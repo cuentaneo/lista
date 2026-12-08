@@ -211,6 +211,14 @@ plugin://script.module.horus?action=play&id=599a2fda91aa55703e2c5a51562d9dbf5d3d
 #EXTINF:-1 group-title="DEPORTES" tvg-id="Primera Federación" tvg-logo="https://i.postimg.cc/50qnMLKV/primera-fed.png" ,Primera Federación (2) New Era VI
 plugin://script.module.horus?action=play&id=b40212c43e96e97542ea00f2129212a054853a57
 #EXTINF:-1 group-title="DEPORTES" tvg-id="M+ Liga de Campeones HD" tvg-logo="https://i.postimg.cc/sXYmBpJb/camp1.png" ,Movistar Liga de Campeones 1080p (1) Elcano
+plugin://script.module.horus?action=play&id=e880ab7163b092526a6c85c578d04a5a66658b9e
+#EXTINF:-1 group-title="DEPORTES" tvg-id="M+ Liga de Campeones HD" tvg-logo="https://i.postimg.cc/sXYmBpJb/camp1.png" ,Movistar Liga de Campeones 1080p (2) Elcano
+plugin://script.module.horus?action=play&id=a04015db1c03bf7b0f58702fb253da3c3f375f65
+#EXTINF:-1 group-title="DEPORTES" tvg-id="M+ Liga de Campeones HD" tvg-logo="https://i.postimg.cc/sXYmBpJb/camp1.png" ,Movistar Liga de Campeones 1080p (3) Elcano
+plugin://script.module.horus?action=play&id=0841f581fedc91402372e3c9bd6479be38b82342
+#EXTINF:-1 group-title="DEPORTES" tvg-id="M+ Liga de Campeones HD" tvg-logo="https://i.postimg.cc/sXYmBpJb/camp1.png" ,Movistar Liga de Campeones 720p (4) Elcano
+plugin://script.module.horus?action=play&id=567cfd867ccb1f07fe8d65e415841e3b32180af5
+#EXTINF:-1 group-title="DEPORTES" tvg-id="M+ Liga de Campeones HD" tvg-logo="https://i.postimg.cc/sXYmBpJb/camp1.png" ,Movistar Liga de Campeones 1080p (1) Elcano
 plugin://script.module.horus?action=play&id=91b2a1fe85f5bb4a6cf9ef6d01cc65883d986920
 #EXTINF:-1 group-title="DEPORTES" tvg-id="M+ Liga de Campeones HD" tvg-logo="https://i.postimg.cc/sXYmBpJb/camp1.png" ,Movistar Liga de Campeones 1080p (2) Sport TV
 plugin://script.module.horus?action=play&id=e572a5178ff72eed7d1d751a18b4b3419699f370
@@ -226,6 +234,10 @@ plugin://script.module.horus?action=play&id=bb5a8bf7752e978460ee1710e5e8950a5c9e
 plugin://script.module.horus?action=play&id=931fd4c24398a24beb9b6ede856ca34339ff2c22
 #EXTINF:-1 group-title="DEPORTES" tvg-id="M+ Liga de Campeones HD" tvg-logo="https://i.postimg.cc/sXYmBpJb/camp1.png" ,Movistar Liga de Campeones 1080p (8) Elcano
 plugin://script.module.horus?action=play&id=91af434b0bb521189286f8cbbab1aed39d7536fe
+#EXTINF:-1 group-title="DEPORTES" tvg-id="M+ Liga de Campeones 2 HD" tvg-logo="https://i.postimg.cc/jSqSBK9f/camp2.png" ,Movistar Liga de Campeones 2 1080p (1) Elcano
+plugin://script.module.horus?action=play&id=658946dcef46b8a61cf8d877ec3849b4bcd2a36b
+#EXTINF:-1 group-title="DEPORTES" tvg-id="M+ Liga de Campeones 2 HD" tvg-logo="https://i.postimg.cc/jSqSBK9f/camp2.png" ,Movistar Liga de Campeones 2 1080p (2) Elcano
+plugin://script.module.horus?action=play&id=898687650f0735e2cb74669f6fb499cd4b8b25b6
 #EXTINF:-1 group-title="DEPORTES" tvg-id="M+ Liga de Campeones 2 HD" tvg-logo="https://i.postimg.cc/jSqSBK9f/camp2.png" ,Movistar Liga de Campeones 2 1080p (1) Elcano
 plugin://script.module.horus?action=play&id=74ab4e4ec7e2da001f473ca40893b7307b8029c5
 #EXTINF:-1 group-title="DEPORTES" tvg-id="M+ Liga de Campeones 2 HD" tvg-logo="https://i.postimg.cc/jSqSBK9f/camp2.png" ,Movistar Liga de Campeones 2 1080p (2) Elcano
