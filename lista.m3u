@@ -1,5 +1,13 @@
 #EXTINF:-1 group-title="DEPORTES" tvg-id="M+ LaLiga HD" tvg-logo="https://i.postimg.cc/RZyP6Cc5/MLIGA.png" ,Movistar LaLiga 1080p (1) Sport TV
 plugin://script.module.horus?action=play&id=31c19ffb3472c289c5bbbbc174449c8ed0d19e38
+#EXTINF:-1 group-title="DEPORTES" tvg-id="M+ LaLiga HD" tvg-logo="https://i.postimg.cc/RZyP6Cc5/MLIGA.png" ,Movistar LaLiga 1080p (2) Elcano Nuevo
+plugin://script.module.horus?action=play&id=8c33a4f3fa7bbb6edb1910aaa6916bb419676b9b
+#EXTINF:-1 group-title="DEPORTES" tvg-id="M+ LaLiga HD" tvg-logo="https://i.postimg.cc/RZyP6Cc5/MLIGA.png" ,Movistar LaLiga 1080p (3) Elcano Nuevo
+plugin://script.module.horus?action=play&id=43c4c353da63ad806e2c26a4ec747965c2ee045c
+#EXTINF:-1 group-title="DEPORTES" tvg-id="M+ LaLiga HD" tvg-logo="https://i.postimg.cc/RZyP6Cc5/MLIGA.png" ,Movistar LaLiga 1080p (4) Elcano Nuevo
+plugin://script.module.horus?action=play&id=5e70d92b0bb5d520867937bd4fb5fb7a5248e938
+#EXTINF:-1 group-title="DEPORTES" tvg-id="M+ LaLiga HD" tvg-logo="https://i.postimg.cc/RZyP6Cc5/MLIGA.png" ,Movistar LaLiga 720p (5) Elcano Nuevo
+plugin://script.module.horus?action=play&id=18b1359b07491a49bc5ade579d664e3449aa43f6
 #EXTINF:-1 group-title="DEPORTES" tvg-id="M+ LaLiga HD" tvg-logo="https://i.postimg.cc/RZyP6Cc5/MLIGA.png" ,Movistar LaLiga 1080p (2) Elcano
 plugin://script.module.horus?action=play&id=623f9ce3c4adfcd9771da41a6cc433632cf2c680
 #EXTINF:-1 group-title="DEPORTES" tvg-id="M+ LaLiga HD" tvg-logo="https://i.postimg.cc/RZyP6Cc5/MLIGA.png" ,Movistar LaLiga 1080p (3) Elcano
@@ -20,6 +28,10 @@ plugin://script.module.horus?action=play&id=75a56863b6fe0407ad4305b4d7ee5643c392
 plugin://script.module.horus?action=play&id=086e4c7ccc0b80e2960a553d04dac1024c7787b9
 #EXTINF:-1 group-title="DEPORTES" tvg-id="M+ LaLiga 2 HD" tvg-logo="https://i.postimg.cc/wv6D3nbY/MLIG2.png" ,Movistar LaLiga 2 1080p (1) Sport TV
 plugin://script.module.horus?action=play&id=b8eb9c9868d487402569bba2d97a8af113d033fe4
+#EXTINF:-1 group-title="DEPORTES" tvg-id="M+ LaLiga 2 HD" tvg-logo="https://i.postimg.cc/wv6D3nbY/MLIG2.png" ,Movistar LaLiga 2 1080p (1) Elcano Nuevo
+plugin://script.module.horus?action=play&id=42c89fd560083de889fa3569f19a3cbd67abbf55
+#EXTINF:-1 group-title="DEPORTES" tvg-id="M+ LaLiga 2 HD" tvg-logo="https://i.postimg.cc/wv6D3nbY/MLIG2.png" ,Movistar LaLiga 2 720p (1) Elcano Nuevo
+plugin://script.module.horus?action=play&id=1e5d8d31adec1ec4483d549ed0d082a3bab91499
 #EXTINF:-1 group-title="DEPORTES" tvg-id="M+ LaLiga 2 HD" tvg-logo="https://i.postimg.cc/wv6D3nbY/MLIG2.png" ,Movistar LaLiga 2 1080p (1) Elcano
 plugin://script.module.horus?action=play&id=38462c0f5c33bd903569526042b2aea58b0bcb4f
 #EXTINF:-1 group-title="DEPORTES" tvg-id="M+ LaLiga 2 HD" tvg-logo="https://i.postimg.cc/wv6D3nbY/MLIG2.png" ,Movistar LaLiga 2 1080p (1) Elcano
@@ -32,6 +44,8 @@ plugin://script.module.horus?action=play&id=caa631e8850e3eb5e7c039063dd8a339ccef
 plugin://script.module.horus?action=play&id=b8eb9c9868d487402569bba2d97a8af113d033fe
 #EXTINF:-1 group-title="DEPORTES" tvg-id="M+ LaLiga 2 HD" tvg-logo="https://i.postimg.cc/wv6D3nbY/MLIG2.png" ,Movistar LaLiga 2 720p Elcano
 plugin://script.module.horus?action=play&id=2c01306506e268ba726f5c30222923b6168a5404
+#EXTINF:-1 group-title="DEPORTES" tvg-id="M+ LaLiga 3 HD" tvg-logo="https://i.postimg.cc/Xv30GgK0/MLIG3.png" ,Movistar LaLiga 3 1080p (1) Elcano Nuevo
+plugin://script.module.horus?action=play&id=6b953b17bc380f95252637b6259025e31029f8e1
 #EXTINF:-1 group-title="DEPORTES" tvg-id="M+ LaLiga 3 HD" tvg-logo="https://i.postimg.cc/Xv30GgK0/MLIG3.png" ,Movistar LaLiga 3 1080p (1) Elcano
 plugin://script.module.horus?action=play&id=0b9d1fcff22c26e249458a3fe83af70adc5477e0
 #EXTINF:-1 group-title="DEPORTES" tvg-id="M+ LaLiga 3 HD" tvg-logo="https://i.postimg.cc/Xv30GgK0/MLIG3.png" ,Movistar LaLiga 3 1080p (2) Elcano
@@ -40,12 +54,16 @@ plugin://script.module.horus?action=play&id=5d75fbc6900598e32cfe9a3dae5517d4d69d
 plugin://script.module.horus?action=play&id=571ce113b9d600a145766443d7417eccab2e1846
 #EXTINF:-1 group-title="DEPORTES" tvg-id="M+ LaLiga 3 HD" tvg-logo="https://i.postimg.cc/Xv30GgK0/MLIG3.png" ,Movistar LaLiga 3 1080 New Era
 plugin://script.module.horus?action=play&id=c9afaf4965ad627ea6983fec9f63e0c1e857028d
+#EXTINF:-1 group-title="DEPORTES" tvg-id="M+ LaLiga 4" tvg-logo="https://i.postimg.cc/ZndHHVF3/MLIG4.png" ,Movistar LaLiga 4 720p Elcano Nuevo
+plugin://script.module.horus?action=play&id=03ca98771e5977e4e2336a446755b78bc758fd95
 #EXTINF:-1 group-title="DEPORTES" tvg-id="M+ LaLiga 4" tvg-logo="https://i.postimg.cc/ZndHHVF3/MLIG4.png" ,Movistar LaLiga 4 1080p Elcano
 plugin://script.module.horus?action=play&id=2a6b1fd8a24b23747db1ea534a51457708523602
 #EXTINF:-1 group-title="DEPORTES" tvg-id="M+ LaLiga 4" tvg-logo="https://i.postimg.cc/ZndHHVF3/MLIG4.png" ,Movistar LaLiga 4 720p Elcano
 plugin://script.module.horus?action=play&id=1bcee22d5476f2eae9dc2cb24e3685152cf285cb
 #EXTINF:-1 group-title="DEPORTES" tvg-id="M+ LaLiga 4" tvg-logo="https://i.postimg.cc/ZndHHVF3/MLIG4.png" ,Movistar LaLiga 4 1080p Sport TV
 plugin://script.module.horus?action=play&id=22178d72e0f255dedd7e56f9474fea879289a6f1
+#EXTINF:-1 group-title="DEPORTES" tvg-id="LaLiga TV BAR HD" tvg-logo="https://i.postimg.cc/sg4YyVw4/ligatvbar.png" ,LaLiga TV bar 1080p (1) Elcano Nuevo
+plugin://script.module.horus?action=play&id=f5b418381a11f4d960430d7527a43de02cf8dbc9
 #EXTINF:-1 group-title="DEPORTES" tvg-id="LaLiga TV BAR HD" tvg-logo="https://i.postimg.cc/sg4YyVw4/ligatvbar.png" ,LaLiga TV bar 1080p (1) Elcano
 plugin://script.module.horus?action=play&id=94d34491106e00394835c8cb68aa94481339b53f
 #EXTINF:-1 group-title="DEPORTES" tvg-id="LaLiga TV BAR HD" tvg-logo="https://i.postimg.cc/sg4YyVw4/ligatvbar.png" ,LaLiga TV bar 1080p (2) Elcano
@@ -58,6 +76,8 @@ plugin://script.module.horus?action=play&id=448a647ba8cd8885588572d609ce02b96123
 plugin://script.module.horus?action=play&id=2f9211669499f413dab1a490198afab2a9b4b57c
 #EXTINF:-1 group-title="DEPORTES" tvg-id="DAZN 2 BAR" tvg-logo="https://i.postimg.cc/SNWT2bgJ/DAZN1.png" ,DAZN 2 BAR ESPAÑA (2) New Era
 plugin://script.module.horus?action=play&id=0f5402f75107112d59d924a5f381cfed33dbe6d2
+#EXTINF:-1 group-title="DEPORTES" tvg-id="LaLiga TV Hypermotion HD" tvg-logo="https://i.postimg.cc/R0Z0HGdH/MLIGS.png" ,LaLiga Hypermotion 720p (1) Elcano Nuevo
+plugin://script.module.horus?action=play&id=14f04652e6c7eb01c47ac1621b75e0fee90fe7be
 #EXTINF:-1 group-title="DEPORTES" tvg-id="LaLiga TV Hypermotion HD" tvg-logo="https://i.postimg.cc/R0Z0HGdH/MLIGS.png" ,LaLiga Hypermotion 1080p (1) Elcano
 plugin://script.module.horus?action=play&id=f823ad18e0676b11271879afc489a9d4c73b7837
 #EXTINF:-1 group-title="DEPORTES" tvg-id="LaLiga TV Hypermotion HD" tvg-logo="https://i.postimg.cc/R0Z0HGdH/MLIGS.png" ,LaLiga Hypermotion 1080p (2) Elcano
@@ -80,6 +100,8 @@ plugin://script.module.horus?action=play&id=a4f072c9b614323ac1258a175f868a909ea3
 plugin://script.module.horus?action=play&id=fe289ab20d8f9dcb426fc6d56ce9dbbddb66e3b3
 #EXTINF:-1 group-title="DEPORTES" tvg-id="LaLiga TV Hypermotion HD" tvg-logo="https://i.postimg.cc/R0Z0HGdH/MLIGS.png" ,LaLiga Hypermotion 1080p (5) New Era II
 plugin://script.module.horus?action=play&id=83e8a605ffebe2062f15dad76b6ffe9486a28eb3
+#EXTINF:-1 group-title="DEPORTES" tvg-id="LaLiga TV Hypermotion 2" tvg-logo="https://i.postimg.cc/VsJWMPkz/MLIGS2.png" ,LaLiga Hypermotion 2 1080p (1) Elcano Nuevo
+plugin://script.module.horus?action=play&id=497712562a3f9458f10bd1a570435b687efc2c6a
 #EXTINF:-1 group-title="DEPORTES" tvg-id="LaLiga TV Hypermotion 2" tvg-logo="https://i.postimg.cc/VsJWMPkz/MLIGS2.png" ,LaLiga Hypermotion 2 1080p (1) Elcano
 plugin://script.module.horus?action=play&id=05c7288c220501d14598ff4f31f54e0195b1a3bc
 #EXTINF:-1 group-title="DEPORTES" tvg-id="LaLiga TV Hypermotion 2" tvg-logo="https://i.postimg.cc/VsJWMPkz/MLIGS2.png" ,LaLiga Hypermotion 2 1080p (2) Elcano
@@ -90,12 +112,16 @@ plugin://script.module.horus?action=play&id=3a21e651c0bffe810cfc8537065cb81f5ed6
 plugin://script.module.horus?action=play&id=8a05571c0c8fe53f160fb7d116cdf97243679e86
 #EXTINF:-1 group-title="DEPORTES" tvg-id="LaLiga TV Hypermotion 2" tvg-logo="https://i.postimg.cc/VsJWMPkz/MLIGS2.png" ,LaLiga Hypermotion 2 1080p (5) New Era
 plugin://script.module.horus?action=play&id=f416f36cc1be370e3f9ac29cd6a9acc0d766f7ba
+#EXTINF:-1 group-title="DEPORTES" tvg-id="LaLiga TV Hypermotion 3" tvg-logo="https://i.postimg.cc/k4C2jbWN/MLIGS3.png" ,LaLiga Hypermotion 3 1080p Elcano Nuevo
+plugin://script.module.horus?action=play&id=d3d72582e2fd665658700cedb13ccec4572485dc
 #EXTINF:-1 group-title="DEPORTES" tvg-id="LaLiga TV Hypermotion 3" tvg-logo="https://i.postimg.cc/k4C2jbWN/MLIGS3.png" ,LaLiga Hypermotion 3 1080p Elcano
 plugin://script.module.horus?action=play&id=7efe62956b1f395161e217df1f438c8bf0d4416b
 #EXTINF:-1 group-title="DEPORTES" tvg-id="LaLiga TV Hypermotion 3" tvg-logo="https://i.postimg.cc/k4C2jbWN/MLIGS3.png" ,LaLiga Hypermotion 3 1080p New Era VI
 plugin://script.module.horus?action=play&id=1ba18731a8e18bb4b3a5dfa5bb7b0f05762849a6
 #EXTINF:-1 group-title="DEPORTES" tvg-id="LaLiga TV Hypermotion 3" tvg-logo="https://i.postimg.cc/k4C2jbWN/MLIGS3.png" ,LaLiga Hypermotion 3 1080p New Era
 plugin://script.module.horus?action=play&id=01445a4b9f0cce21da59408d1a2c3d028b803a81
+#EXTINF:-1 group-title="DEPORTES" tvg-id="Movistar Plus HD" tvg-logo="https://i.postimg.cc/VNWQwbCL/MPLUS.png" ,Movistar plus 1080p (1) Elcano Nuevo
+plugin://script.module.horus?action=play&id=c1ed5554ab4df934bd1205fe11d239465355f001
 #EXTINF:-1 group-title="DEPORTES" tvg-id="Movistar Plus HD" tvg-logo="https://i.postimg.cc/VNWQwbCL/MPLUS.png" ,Movistar plus 1080p (1) Elcano
 plugin://script.module.horus?action=play&id=1ab443f5b4beb6d586f19e8b25b9f9646cf2ab78
 #EXTINF:-1 group-title="DEPORTES" tvg-id="Movistar Plus HD" tvg-logo="https://i.postimg.cc/VNWQwbCL/MPLUS.png" ,Movistar plus 1080p (2) New Era
@@ -110,6 +136,10 @@ plugin://script.module.horus?action=1ab443f5b4beb6d586f19e8b25b9f9646cf2ab78
 plugin://script.module.horus?action=play&id=fbc39d8a9e5d7c9ac6a1438d440104620f54e09c
 #EXTINF:-1 group-title="DEPORTES" tvg-id="DAZN LaLiga HD" tvg-logo="https://i.postimg.cc/MpbwtRHm/DAZNLI.png" ,DAZN LaLiga 1080p (0) Sport TV
 plugin://script.module.horus?action=play&id=dda5d2cace9bc4cb0918e62bc50d657d4a10496a
+#EXTINF:-1 group-title="DEPORTES" tvg-id="DAZN LaLiga HD" tvg-logo="https://i.postimg.cc/MpbwtRHm/DAZNLI.png" ,DAZN LaLiga 1080p (1) Elcano Nuevo
+plugin://script.module.horus?action=play&id=7caded8e339118a602730f38becd4c9ec8dc07d5
+#EXTINF:-1 group-title="DEPORTES" tvg-id="DAZN LaLiga HD" tvg-logo="https://i.postimg.cc/MpbwtRHm/DAZNLI.png" ,DAZN LaLiga 1080p (1) Elcano Nuevo
+plugin://script.module.horus?action=play&id=6718492345fd1a00a616d1ad5e34fd870ce71a92
 #EXTINF:-1 group-title="DEPORTES" tvg-id="DAZN LaLiga HD" tvg-logo="https://i.postimg.cc/MpbwtRHm/DAZNLI.png" ,DAZN LaLiga 1080p (1) Elcano
 plugin://script.module.horus?action=play&id=8c0fa8c0f1be146dcc64a94e37c64993df86c72a
 #EXTINF:-1 group-title="DEPORTES" tvg-id="DAZN LaLiga HD" tvg-logo="https://i.postimg.cc/MpbwtRHm/DAZNLI.png" ,DAZN LaLiga 1080p (2) Elcano
@@ -146,6 +176,10 @@ plugin://script.module.horus?action=play&id=8c71f0e0a5476e10950fc827f9d2a507340a
 plugin://script.module.horus?action=play&id=d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
 #EXTINF:-1 group-title="DEPORTES" tvg-id="DAZN 1 HD" tvg-logo="https://i.postimg.cc/SNWT2bgJ/DAZN1.png" ,DAZN 1 1080p Sport TV
 plugin://script.module.horus?action=play&id=1e7f5efc1913efaf7042a9b1a49d1f9adc5bc187
+#EXTINF:-1 group-title="DEPORTES" tvg-id="DAZN 1 HD" tvg-logo="https://i.postimg.cc/SNWT2bgJ/DAZN1.png" ,DAZN 1 1080p (1) Elcano Nuevo
+plugin://script.module.horus?action=play&id=8984eba370167ec1dbaf7e1a3625f7390a1fa5de
+#EXTINF:-1 group-title="DEPORTES" tvg-id="DAZN 1 HD" tvg-logo="https://i.postimg.cc/SNWT2bgJ/DAZN1.png" ,DAZN 1 720p (1) Elcano Nuevo
+plugin://script.module.horus?action=play&id=ae3df9af80673891226817f0f8839542745b06e8
 #EXTINF:-1 group-title="DEPORTES" tvg-id="DAZN 1 HD" tvg-logo="https://i.postimg.cc/SNWT2bgJ/DAZN1.png" ,DAZN 1 1080p (1) Elcano
 plugin://script.module.horus?action=play&id=dddff67edfa7061f643ec5ae0be110169850363d
 #EXTINF:-1 group-title="DEPORTES" tvg-id="DAZN 1 HD" tvg-logo="https://i.postimg.cc/SNWT2bgJ/DAZN1.png" ,DAZN 1 1080p (1) Elcano
@@ -164,6 +198,12 @@ plugin://script.module.horus?action=play&id=4141892f5df7d6474bf0279895ce02b7336c
 plugin://script.module.horus?action=play&id=5b776533534b767a84dfda263825ad10f30a8ec7
 #EXTINF:-1 group-title="DEPORTES" tvg-id="DAZN 2 HD" tvg-logo="https://i.postimg.cc/pThkPw9V/dazn2.png" ,DAZN 2 1080p Sport TV
 plugin://script.module.horus?action=play&id=b0eabe0fdd02fdd165896236765a9b753a2ff516
+#EXTINF:-1 group-title="DEPORTES" tvg-id="DAZN 2 HD" tvg-logo="https://i.postimg.cc/pThkPw9V/dazn2.png" ,DAZN 2 1080p (1) Elcano Nuevo
+plugin://script.module.horus?action=play&id=53a19b9569bc86e3a596042ddd33c4a63605f1e4
+#EXTINF:-1 group-title="DEPORTES" tvg-id="DAZN 2 HD" tvg-logo="https://i.postimg.cc/pThkPw9V/dazn2.png" ,DAZN 2 1080p (1) Elcano Nuevo
+plugin://script.module.horus?action=play&id=716a1ac0a0145f58fcf956f4f0f498cda3508a7b
+#EXTINF:-1 group-title="DEPORTES" tvg-id="DAZN 2 HD" tvg-logo="https://i.postimg.cc/pThkPw9V/dazn2.png" ,DAZN 2 720p (1) Elcano Nuevo
+plugin://script.module.horus?action=play&id=e5657e649871a95751c3da49b3989ae3c66f5da0
 #EXTINF:-1 group-title="DEPORTES" tvg-id="DAZN 2 HD" tvg-logo="https://i.postimg.cc/pThkPw9V/dazn2.png" ,DAZN 2 1080p (1) Elcano
 plugin://script.module.horus?action=play&id=01ce89b571b6c89bc19ccaafc913d483ac65c61d
 #EXTINF:-1 group-title="DEPORTES" tvg-id="DAZN 2 HD" tvg-logo="https://i.postimg.cc/pThkPw9V/dazn2.png" ,DAZN 2 1080p (3) New Era
@@ -172,6 +212,8 @@ plugin://script.module.horus?action=play&id=8b081c8afbd9beafc8c5fbf0115eb36eadb0
 plugin://script.module.horus?action=play&id=fb2dd566824658eeab27aae19a01c09430f1a97d
 #EXTINF:-1 group-title="DEPORTES" tvg-id="DAZN 2 HD" tvg-logo="https://i.postimg.cc/pThkPw9V/dazn2.png" ,DAZN 2 1080p (5) New Era (fhd)
 plugin://script.module.horus?action=play&id=fb2dd566824658eeab27aae19a01c09430f1a97d
+#EXTINF:-1 group-title="DEPORTES" tvg-id="DAZN 3 HD" tvg-logo="https://i.postimg.cc/QMBc7pj0/DAZN3.png" ,DAZN 3 1080p Elcano Nuevo
+plugin://script.module.horus?action=play&id=1a8dec8296b7811b96d8890ab58d50999544d873
 #EXTINF:-1 group-title="DEPORTES" tvg-id="DAZN 3 HD" tvg-logo="https://i.postimg.cc/QMBc7pj0/DAZN3.png" ,DAZN 3 1080p New Loop
 plugin://script.module.horus?action=play&id=98fba924421aa1e4bd28e74d74a2726d0459b594
 #EXTINF:-1 group-title="DEPORTES" tvg-id="DAZN 3 HD" tvg-logo="https://i.postimg.cc/QMBc7pj0/DAZN3.png" ,DAZN 3 1080p Sport TV
@@ -210,6 +252,16 @@ plugin://script.module.horus?action=play&id=692d6a47ba99fbfc67fa947e468e859c7f2b
 plugin://script.module.horus?action=play&id=599a2fda91aa55703e2c5a51562d9dbf5d3d31d9
 #EXTINF:-1 group-title="DEPORTES" tvg-id="Primera Federación" tvg-logo="https://i.postimg.cc/50qnMLKV/primera-fed.png" ,Primera Federación (2) New Era VI
 plugin://script.module.horus?action=play&id=b40212c43e96e97542ea00f2129212a054853a57
+#EXTINF:-1 group-title="DEPORTES" tvg-id="M+ Liga de Campeones HD" tvg-logo="https://i.postimg.cc/sXYmBpJb/camp1.png" ,Movistar Liga de Campeones 1080p (1) Elcano Nuevo
+plugin://script.module.horus?action=play&id=bf724ca04fefc226a51c1b6c4f6700fdf3b23a92
+#EXTINF:-1 group-title="DEPORTES" tvg-id="M+ Liga de Campeones HD" tvg-logo="https://i.postimg.cc/sXYmBpJb/camp1.png" ,Movistar Liga de Campeones 1080p (1) Elcano Nuevo
+plugin://script.module.horus?action=play&id=0dcdaef919482b61a0b2c5fba7c1d5ae3d29d5c5
+#EXTINF:-1 group-title="DEPORTES" tvg-id="M+ Liga de Campeones HD" tvg-logo="https://i.postimg.cc/sXYmBpJb/camp1.png" ,Movistar Liga de Campeones 1080p (1) Elcano Nuevo
+plugin://script.module.horus?action=play&id=5c3503694678989bf60972a3aa4b2051feaacbeb
+#EXTINF:-1 group-title="DEPORTES" tvg-id="M+ Liga de Campeones HD" tvg-logo="https://i.postimg.cc/sXYmBpJb/camp1.png" ,Movistar Liga de Campeones 720p (1) Elcano Nuevo
+plugin://script.module.horus?action=play&id=527bcff5a11d9f8a1b7e40328944e40775de35a4
+#EXTINF:-1 group-title="DEPORTES" tvg-id="M+ Liga de Campeones HD" tvg-logo="https://i.postimg.cc/sXYmBpJb/camp1.png" ,Movistar Liga de Campeones 720p (1) Elcano Nuevo
+plugin://script.module.horus?action=play&id=013082ea66efb74a3adb774e62d3c9584d71ddda
 #EXTINF:-1 group-title="DEPORTES" tvg-id="M+ Liga de Campeones HD" tvg-logo="https://i.postimg.cc/sXYmBpJb/camp1.png" ,Movistar Liga de Campeones 1080p (1) Elcano
 plugin://script.module.horus?action=play&id=e880ab7163b092526a6c85c578d04a5a66658b9e
 #EXTINF:-1 group-title="DEPORTES" tvg-id="M+ Liga de Campeones HD" tvg-logo="https://i.postimg.cc/sXYmBpJb/camp1.png" ,Movistar Liga de Campeones 1080p (2) Elcano
@@ -234,6 +286,8 @@ plugin://script.module.horus?action=play&id=bb5a8bf7752e978460ee1710e5e8950a5c9e
 plugin://script.module.horus?action=play&id=931fd4c24398a24beb9b6ede856ca34339ff2c22
 #EXTINF:-1 group-title="DEPORTES" tvg-id="M+ Liga de Campeones HD" tvg-logo="https://i.postimg.cc/sXYmBpJb/camp1.png" ,Movistar Liga de Campeones 1080p (8) Elcano
 plugin://script.module.horus?action=play&id=91af434b0bb521189286f8cbbab1aed39d7536fe
+#EXTINF:-1 group-title="DEPORTES" tvg-id="M+ Liga de Campeones 2 HD" tvg-logo="https://i.postimg.cc/jSqSBK9f/camp2.png" ,Movistar Liga de Campeones 2 1080p (1) Elcano Nuevo
+plugin://script.module.horus?action=play&id=424065d6d1e52f7aa752d17d8edc3a445ce14923
 #EXTINF:-1 group-title="DEPORTES" tvg-id="M+ Liga de Campeones 2 HD" tvg-logo="https://i.postimg.cc/jSqSBK9f/camp2.png" ,Movistar Liga de Campeones 2 1080p (1) Elcano
 plugin://script.module.horus?action=play&id=658946dcef46b8a61cf8d877ec3849b4bcd2a36b
 #EXTINF:-1 group-title="DEPORTES" tvg-id="M+ Liga de Campeones 2 HD" tvg-logo="https://i.postimg.cc/jSqSBK9f/camp2.png" ,Movistar Liga de Campeones 2 1080p (2) Elcano
@@ -246,6 +300,8 @@ plugin://script.module.horus?action=play&id=bb26037a253866d341778181eff5c8637240
 plugin://script.module.horus?action=play&id=338b5de78b0b40a6f9ca3cc0cf9be93341b9ceea
 #EXTINF:-1 group-title="DEPORTES" tvg-id="M+ Liga de Campeones 2 HD" tvg-logo="https://i.postimg.cc/jSqSBK9f/camp2.png" ,Movistar Liga de Campeones 2 720p (1) Elcano
 plugin://script.module.horus?action=play&id=38f7b2044e549df2039ff26cefa6f9a60c854d5e
+#EXTINF:-1 group-title="DEPORTES" tvg-id="M+ Liga de Campeones 3 HD" tvg-logo="https://i.postimg.cc/Qdvv1JpM/camp3.png" ,Movistar Liga de Campeones 3 720p (1) Elcano Nuevo
+plugin://script.module.horus?action=play&id=fc3d482dd17e5652d64bac025b0050dcb15f1dac
 #EXTINF:-1 group-title="DEPORTES" tvg-id="M+ Liga de Campeones 3 HD" tvg-logo="https://i.postimg.cc/Qdvv1JpM/camp3.png" ,Movistar Liga de Campeones 3 1080p (1) Elcano
 plugin://script.module.horus?action=play&id=cfc371890bfb502737a26de5215e50929c52d0f9
 #EXTINF:-1 group-title="DEPORTES" tvg-id="M+ Liga de Campeones 3 HD" tvg-logo="https://i.postimg.cc/Qdvv1JpM/camp3.png" ,Movistar Liga de Campeones 3 1080p (2) Elcano
@@ -256,6 +312,8 @@ plugin://script.module.horus?action=play&id=85a8e0675bc27ddfd403b8f72953c606d07a
 plugin://script.module.horus?action=play&id=90f7941c6bf7ca4b18084a1dca7bc15b9b179373
 #EXTINF:-1 group-title="DEPORTES" tvg-id="M+ Liga de Campeones 3 HD" tvg-logo="https://i.postimg.cc/Qdvv1JpM/camp3.png" ,Movistar Liga de Campeones 3 720p (1) Elcano
 plugin://script.module.horus?action=play&id=5b7f54b12e0f96ceba1299f44eac4b0f97403e4e
+#EXTINF:-1 group-title="DEPORTES" tvg-id="M+ Liga de Campeones 4" tvg-logo="https://i.postimg.cc/8C8njPSJ/camp4.png" ,Movistar Liga de Campeones 4 720p (1) Elcano Nuevo
+plugin://script.module.horus?action=play&id=c4393902069d6995e7f4e4afeb115a0998c28182
 #EXTINF:-1 group-title="DEPORTES" tvg-id="M+ Liga de Campeones 4" tvg-logo="https://i.postimg.cc/8C8njPSJ/camp4.png" ,Movistar Liga de Campeones 4 1080p (1) Elcano
 plugin://script.module.horus?action=play&id=5ba9368d80d2f87ac1c6d71df4e7e6e26e6911f2
 #EXTINF:-1 group-title="DEPORTES" tvg-id="M+ Liga de Campeones 4" tvg-logo="https://i.postimg.cc/8C8njPSJ/camp4.png" ,Movistar Liga de Campeones 4 1080p (2) Elcano
@@ -326,6 +384,14 @@ plugin://script.module.horus?action=play&id=63ad519ec9602ea12f7867cf15914b2537bb
 plugin://script.module.horus?action=play&id=28205d7c9776b96a1f479c9082e80bd1e18f5afd
 #EXTINF:-1 group-title="DEPORTES" tvg-id="M+ Copa del Rey" tvg-logo="https://i.postimg.cc/Gh0NTydV/MCOPA.png" ,Movistar Copa del Rey 720p (1) Elcano
 plugin://script.module.horus?action=play&id=b51f2d9a15b6956a44385b6be531bcabeb099d9d
+#EXTINF:-1 group-title="DEPORTES" tvg-id="DAZN F1 HD" tvg-logo="https://i.postimg.cc/HnL6frQK/MVF1.png" ,DAZN F1 1080p (1) Elcano Nuevo
+plugin://script.module.horus?action=play&id=34c9911d444359cb399bef96e3eadc7224bcb9c8
+#EXTINF:-1 group-title="DEPORTES" tvg-id="DAZN F1 HD" tvg-logo="https://i.postimg.cc/HnL6frQK/MVF1.png" ,DAZN F1 1080p (1) Elcano Nuevo
+plugin://script.module.horus?action=play&id=d5ed3a3b48d04ce41e444e0ff4a7979afb14997a
+#EXTINF:-1 group-title="DEPORTES" tvg-id="DAZN F1 HD" tvg-logo="https://i.postimg.cc/HnL6frQK/MVF1.png" ,DAZN F1 1080p (1) Elcano Nuevo
+plugin://script.module.horus?action=play&id=a7cd1708631b7a3f8ed689a27cd460a93aaa34da
+#EXTINF:-1 group-title="DEPORTES" tvg-id="DAZN F1 HD" tvg-logo="https://i.postimg.cc/HnL6frQK/MVF1.png" ,DAZN F1 720p (1) Elcano Nuevo
+plugin://script.module.horus?action=play&id=a0a33baea562c181d5584ec52469da1c00182fd9
 #EXTINF:-1 group-title="DEPORTES" tvg-id="DAZN F1 HD" tvg-logo="https://i.postimg.cc/HnL6frQK/MVF1.png" ,DAZN F1 1080p (1) Elcano
 plugin://script.module.horus?action=play&id=d719181097d256073844390b3e094fbcb1bceaa4
 #EXTINF:-1 group-title="DEPORTES" tvg-id="DAZN F1 HD" tvg-logo="https://i.postimg.cc/HnL6frQK/MVF1.png" ,DAZN F1 720p (2) Elcano
