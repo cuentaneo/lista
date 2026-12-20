@@ -12,7 +12,7 @@ plugin://script.module.horus?action=play&id=bd49245aabf870196425d318f2df3a08ab1f
 plugin://script.module.horus?action=play&id=f660e3a54a5430377416880af26cb820c806a030
 #EXTINF:-1 group-title="DEPORTES" tvg-id="M+ LaLiga HD" tvg-logo="https://i.postimg.cc/RZyP6Cc5/MLIGA.png" ,Movistar LaLiga 1080p (5) New Loop nuevo
 plugin://script.module.horus?action=play&id=31c19ffb3472c289c5bbbbc174449c8ed0d19e38
-#EXTINF:-1 group-title="DEPORTES" tvg-id="M+ LaLiga HD" tvg-logo="https://i.postimg.cc/RZyP6Cc5/MLIGA.png" ,Movistar LaLiga 720p (5) New Era III nuevo
+#EXTINF:-1 group-title="DEPORTES" tvg-id="M+ LaLiga HD" tvg-logo="https://i.postimg.cc/RZyP6Cc5/MLIGA.png" ,Movistar LaLiga 1080p (5) New Era III nuevo
 plugin://script.module.horus?action=play&id=7108ad98920a87cc7dc857748e69a5d725890b98
 #EXTINF:-1 group-title="DEPORTES" tvg-id="M+ LaLiga HD" tvg-logo="https://i.postimg.cc/RZyP6Cc5/MLIGA.png" ,Movistar LaLiga 720p (5) New Era VI nuevo
 plugin://script.module.horus?action=play&id=0b5f802f2de6488b4023d0f05195486e19d81ed7
