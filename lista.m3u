@@ -126,6 +126,8 @@ plugin://script.module.horus?action=play&id=96baa77925ec0d7b25b3514564c814310a66
 plugin://script.module.horus?action=play&id=899a86bbb2e54ac430396ed75fad5aff3da39742
 #EXTINF:-1 group-title="DEPORTES" tvg-id="LaLiga TV Hypermotion 2" tvg-logo="https://i.postimg.cc/VsJWMPkz/MLIGS2.png" ,LaLiga Hypermotion 2 720p (1) Elcano Nuevo
 plugin://script.module.horus?action=play&id=4eebe422997f06d1b4cb4ef61577338a42947d42
+#EXTINF:-1 group-title="DEPORTES" tvg-id="LaLiga TV Hypermotion 2" tvg-logo="https://i.postimg.cc/VsJWMPkz/MLIGS2.png" ,LaLiga Hypermotion 2 1080p (1) New loop nuevo
+plugin://script.module.horus?action=play&id=cafdd40301fad92c6929960e98b1a6feefcf6f18
 #EXTINF:-1 group-title="DEPORTES" tvg-id="LaLiga TV Hypermotion 2" tvg-logo="https://i.postimg.cc/VsJWMPkz/MLIGS2.png" ,LaLiga Hypermotion 2 1080p (1) Elcano
 plugin://script.module.horus?action=play&id=05c7288c220501d14598ff4f31f54e0195b1a3bc
 #EXTINF:-1 group-title="DEPORTES" tvg-id="LaLiga TV Hypermotion 2" tvg-logo="https://i.postimg.cc/VsJWMPkz/MLIGS2.png" ,LaLiga Hypermotion 2 1080p (2) Elcano
